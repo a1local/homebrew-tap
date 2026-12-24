@@ -1,6 +1,6 @@
 cask "wryte" do
-  version "1.7.1"
-  sha256 "98c58165ac3c089e5e9ef306d7b9ce64e342add1913a7b7d529fc431221cc5ee"
+  version "1.8"
+  sha256 "7658625ea8ae74206d42a068c32f100219c48606d7f14a76c95e053b0f4124fd"
 
   url "https://wryte.net/downloads/Wryte-#{version}.dmg"
   name "Wryte"
